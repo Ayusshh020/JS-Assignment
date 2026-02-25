@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Pro - Shadow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Weather Checker</h1>
+        <div class="button-group">
+            <button onclick="getWeather('London', 51.5074, -0.1278)">London</button>
+            <button onclick="getWeather('New York', 40.7128, -74.0060)">New York</button>
+            <button onclick="getWeather('Tokyo', 35.6762, 139.6503)">Tokyo</button>
+            <button onclick="getWeather('Delhi', 28.6139, 77.2090)">Delhi</button>
+            <button onclick="getWeather('Sydney', -33.8688, 151.2093)">Sydney</button>
+        </div>
+
+        <div id="display-card" class="card">
+            <p id="weather-text">Click a city to see live weather</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

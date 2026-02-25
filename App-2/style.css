@@ -1,0 +1,15 @@
+body { font-family: sans-serif; background: #2c3e50; color: white; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+.screen { background: #34495e; padding: 30px; border-radius: 20px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+
+.header { display: flex; justify-content: space-around; margin-bottom: 20px; border-bottom: 2px solid #555; }
+.grid { display: grid; grid-template-columns: repeat(3, 100px); grid-gap: 15px; margin: auto; }
+
+/* Hole and Mole styling */
+.hole { width: 100px; height: 100px; background: #795548; border-radius: 50%; border: 5px solid #3d2b1f; cursor: pointer; position: relative; overflow: hidden; }
+
+/* The Mole */
+.mole { width: 80px; height: 80px; background: #ff9800; border-radius: 50%; position: absolute; bottom: -100px; left: 10px; transition: 0.2s; border: 4px solid #fff; }
+.mole.up { bottom: 10px; } /* Mole pops up */
+
+input { padding: 10px; margin-bottom: 10px; border-radius: 5px; border: none; }
+button { padding: 10px 20px; background: #27ae60; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }

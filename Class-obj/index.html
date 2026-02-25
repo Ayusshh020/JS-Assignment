@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Rupee Bank System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <h2>₹ My Bank</h2>
+        
+        <div class="account-card">
+            <div class="balance-section">
+                <small>Available Balance</small>
+                <h1>₹ <span id="balance">500</span></h1>
+            </div>
+            
+            <div class="input-group">
+                <input type="number" id="amount" placeholder="Enter amount in ₹">
+            </div>
+            
+            <div class="actions">
+                <button class="btn-add" onclick="handleDeposit()">Deposit</button>
+                <button class="btn-take" onclick="handleWithdraw()">Withdraw</button>
+            </div>
+            
+            <p id="msg" class="error-text"></p>
+        </div>
+
+        <div class="log-section">
+            <h4>History</h4>
+            <ul id="log"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

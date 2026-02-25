@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Whack-a-Mole!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="setup" class="screen">
+        <h1>Whack-a-Mole</h1>
+        <input type="text" id="pName" placeholder="Enter Your Name">
+        <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <div id="game" class="screen" style="display:none;">
+        <div class="header">
+            <h3>Player: <span id="displayName"></span></h3>
+            <h3>Score: <span id="score">0</span></h3>
+            <h3>Time: <span id="timeLeft">20</span>s</h3>
+        </div>
+
+        <div class="grid">
+            <div class="hole" id="h0" onclick="hit(0)"></div>
+            <div class="hole" id="h1" onclick="hit(1)"></div>
+            <div class="hole" id="h2" onclick="hit(2)"></div>
+            <div class="hole" id="h3" onclick="hit(3)"></div>
+            <div class="hole" id="h4" onclick="hit(4)"></div>
+            <div class="hole" id="h5" onclick="hit(5)"></div>
+            <div class="hole" id="h6" onclick="hit(6)"></div>
+            <div class="hole" id="h7" onclick="hit(7)"></div>
+            <div class="hole" id="h8" onclick="hit(8)"></div>
+        </div>
+
+        <div class="controls">
+            <button id="resetBtn" onclick="restartGame()" style="display:none; background:#e74c3c;">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

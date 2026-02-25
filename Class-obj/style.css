@@ -1,0 +1,73 @@
+/* Page Setup */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #eef2f3;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+/* Center Container */
+.main-container {
+    width: 380px;
+    text-align: center;
+}
+
+/* Main Card */
+.account-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* Balance Text */
+.balance-section h1 {
+    margin: 5px 0 20px 0;
+    color: #2c3e50;
+}
+
+/* Input Box */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+/* Buttons Styling */
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-add { background: #27ae60; color: white; }
+.btn-take { background: #e74c3c; color: white; }
+
+button:hover { opacity: 0.8; }
+
+/* History List */
+.log-section {
+    text-align: left;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+ul { list-style: none; padding: 0; font-size: 14px; }
+li { padding: 8px 0; border-bottom: 1px solid #eee; }
+.error-text { color: #e74c3c; font-size: 13px; margin-top: 10px; }
